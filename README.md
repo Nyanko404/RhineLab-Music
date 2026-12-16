@@ -2,8 +2,8 @@
 
 **把萊茵生命的終端，做成可實際操作的 Windows 64 位元三維桌面音樂播放器。**
 
-[![下載 v1.0.0 免安裝攜帶版](https://img.shields.io/badge/下載_v1.0.0-免安裝攜帶版_ZIP-2a3030?style=for-the-badge)](https://github.com/ychengyu/RhineLab-Music/releases/download/v1.0.0/RhineLab-Music-Portable-v1.0.0-Win64.zip)
-[![GitHub Release](https://img.shields.io/badge/Releases-v1.0.0-4b5350?style=for-the-badge)](https://github.com/ychengyu/RhineLab-Music/releases/tag/v1.0.0)
+[![下載 v1.0.0 免安裝攜帶版](https://img.shields.io/badge/下載_v1.0.0-免安裝攜帶版_ZIP-2a3030?style=for-the-badge)](https://github.com/Nyanko404/RhineLab-Music/releases/download/v1.0.0/RhineLab-Music-Portable-v1.0.0-Win64.zip)
+[![GitHub Release](https://img.shields.io/badge/Releases-v1.0.0-4b5350?style=for-the-badge)](https://github.com/Nyanko404/RhineLab-Music/releases/tag/v1.0.0)
 
 RhineLab Music 為專注於 **Windows 電腦桌面端** 的 3D 互動音樂播放器，採用 **TypeScript + Three.js + Vite** 即時三維渲染架構與無邊框 WebView2 原生宿主，具備透明玻璃唱片匣檢視、音樂頻譜律動、本機無損與跨平臺串流音訊代理、1080p / 2K / 4K 超採樣渲染以及 FXAA / SMAA / TAA 抗鋸齒管線。
 
@@ -11,11 +11,11 @@ RhineLab Music 為專注於 **Windows 電腦桌面端** 的 3D 互動音樂播�
 
 ## 直接下載安裝（Windows 10 / 11 64 位元）
 
-前往 **[GitHub Releases (v1.0.0)](https://github.com/ychengyu/RhineLab-Music/releases/tag/v1.0.0)** 下載：
+前往 **[GitHub Releases (v1.0.0)](https://github.com/Nyanko404/RhineLab-Music/releases/tag/v1.0.0)** 下載：
 
 | 版本 | 檔案 | 說明 |
 | --- | --- | --- |
-| **免安裝攜帶版 ZIP** | [`RhineLab-Music-Portable-v1.0.0-Win64.zip`](https://github.com/ychengyu/RhineLab-Music/releases/download/v1.0.0/RhineLab-Music-Portable-v1.0.0-Win64.zip) | 解壓縮至任意資料夾後，直接雙擊執行 `RhineLab-Music.exe` 即可使用 |
+| **免安裝攜帶版 ZIP** | [`RhineLab-Music-Portable-v1.0.0-Win64.zip`](https://github.com/Nyanko404/RhineLab-Music/releases/download/v1.0.0/RhineLab-Music-Portable-v1.0.0-Win64.zip) | 解壓縮至任意資料夾後，直接雙擊執行 `RhineLab-Music.exe` 即可使用 |
 ---
 
 ## 核心功能
